@@ -2,6 +2,7 @@
 
 Aplicação interativa para criação e visualização de grafos desenvolvida em **C** utilizando **Raylib**.
 O projeto também possui uma versão web compilada para **WebAssembly** utilizando **Emscripten**.
+Foi desenvolvida para o projeto final da matéria de Algoritmos em Grafos.
 
 A aplicação permite criar vértices, arestas, executar algoritmos clássicos de grafos e importar/exportar grafos diretamente na interface gráfica.
 
